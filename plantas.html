@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plantas medicinales | MEDIPLANT</title>
+<meta name="description" content="Catálogo de plantas medicinales de Misantla, Veracruz: búsqueda por nombre común, científico o uso tradicional, con filtros por forma de crecimiento y relación con Misantla.">
+<link rel="icon" href="assets/icons/hoja.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="hoja" viewBox="0 0 32 32"><path d="M5 27C5 14 12 6 28 5c0 15-7 22-20 22" fill="currentColor"/><path d="M5 28c6-9 11-14 17-18" stroke="#F7F5EC" stroke-width="1.6" fill="none"/></symbol></svg>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera" id="cabecera">
+  <div class="contenedor barra">
+    <a class="logo" href="index.html" aria-label="MEDIPLANT, inicio"><svg width="28" height="28" aria-hidden="true"><use href="#hoja"/></svg>MEDIPLANT</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="visually-hidden">Abrir menú</span><span class="barras" aria-hidden="true"></span></button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="plantas.html" aria-current="page">Plantas medicinales</a></li>
+        <li><a href="conocimiento.html">Conocimiento tradicional</a></li>
+        <li><a href="acerca.html">Acerca del proyecto</a></li>
+        <li><a href="fuentes.html">Fuentes de información</a></li>
+      </ul>
+      <a class="btn btn-primario" href="plantas.html">Explorar plantas</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="pagina-cab">
+  <div class="contenedor">
+    <p class="etiqueta">Catálogo</p>
+    <h1>Plantas medicinales</h1>
+    <p class="lema">Un herbario digital del conocimiento tradicional.</p>
+    <p class="lead">Consulta las plantas medicinales documentadas en Misantla y en otras localidades de Veracruz. Busca por nombre común, nombre científico o por el padecimiento para el que se usan tradicionalmente.</p>
+  </div>
+</section>
+
+<section class="seccion catalogo-seccion" aria-labelledby="catT">
+  <div class="contenedor">
+    <h2 id="catT" class="visually-hidden">Catálogo de plantas</h2>
+    <div class="resumen-catalogo">
+      <p><strong>¿Cómo leer el catálogo?</strong> Cada tarjeta indica si la planta está <span class="amb amb-misantla">documentada en Misantla</span> o si solo se ha registrado en <span class="amb amb-regional">otras localidades de Veracruz</span>. Dentro de cada ficha encontrarás qué es la planta, dónde se encuentra, sus usos tradicionales y las preparaciones que se han documentado.</p>
+    </div>
+
+    <div class="herramientas" id="herramientas">
+      <form class="buscador" role="search" id="formBuscador">
+        <label for="buscar">Buscar por nombre o por uso tradicional</label>
+        <input type="search" id="buscar" name="buscar" placeholder="Ejemplo: capulín, Ocimum o espanto" autocomplete="off">
+      </form>
+      <div class="filtros-grupos">
+        <div class="filtros" role="group" aria-labelledby="filtrosEvT">
+          <span id="filtrosEvT">Relación con Misantla</span>
+          <div id="filtrosEvidencia" class="filtros-lista"></div>
+        </div>
+        <div class="filtros" role="group" aria-labelledby="filtrosT">
+          <span id="filtrosT">Forma de crecimiento</span>
+          <div id="filtros" class="filtros-lista"></div>
+        </div>
+      </div>
+    </div>
+
+    <p class="contador" id="contador" role="status" aria-live="polite"></p>
+    <noscript><p class="aviso-js">El catálogo necesita JavaScript para mostrarse. Actívalo en tu navegador para consultar las plantas.</p></noscript>
+    <ul class="rejilla-plantas catalogo" id="catalogo"></ul>
+
+    <div class="vacio" id="vacio" hidden>
+      <h3>No encontramos plantas con esa búsqueda</h3>
+      <p>Revisa la escritura o prueba con otro nombre. También puedes quitar el filtro activo.</p>
+      <button type="button" class="btn btn-sec" id="limpiar">Limpiar búsqueda y filtros</button>
+    </div>
+  </div>
+</section>
+
+<section class="contenedor">
+  <aside class="aviso" aria-labelledby="fuenteT">
+    <h2 id="fuenteT">Sobre la información de este catálogo</h2>
+    <p>Cada planta se incorpora únicamente cuando una investigación, publicación o nota identificable la documenta. Los usos descritos son prácticas tradicionales reportadas, no tratamientos recomendados, y no sustituyen la valoración ni las indicaciones de profesionales de la salud.</p>
+  </aside>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie-grid">
+    <div>
+      <a class="logo" href="index.html"><svg width="28" height="28" aria-hidden="true"><use href="#hoja"/></svg>MEDIPLANT</a>
+      <p>Archivo cultural digital sobre el conocimiento tradicional de las plantas medicinales de Misantla, Veracruz.</p>
+    </div>
+    <nav aria-label="Pie de página"><ul>
+      <li><a href="plantas.html">Plantas medicinales</a></li>
+      <li><a href="conocimiento.html">Conocimiento tradicional</a></li>
+      <li><a href="acerca.html">Acerca del proyecto</a></li>
+      <li><a href="fuentes.html">Fuentes de información</a></li>
+    </ul></nav>
+    <p>Misantla, Veracruz, México</p>
+  </div>
+  <div class="contenedor pie-creditos">
+    <p>Proyecto académico, Ingeniería en Sistemas Computacionales, Instituto Tecnológico Superior de Misantla.<br>Arturo Pérez Alejo, Azael González Pérez, Martín García López y Víctor Javier Araujo Martínez.</p>
+  </div>
+</footer>
+<script src="js/datos-plantas.js"></script>
+<script src="assets/images/creditos.js"></script>
+<script src="js/fotos.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/main.js"></script>
+<script src="js/plantas.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEDIPLANT | Plantas medicinales tradicionales de Misantla, Veracruz</title>
+<meta name="description" content="MEDIPLANT preserva, organiza y difunde el conocimiento tradicional sobre las plantas medicinales de Misantla, Veracruz: catálogo, fichas y saberes documentados.">
+<link rel="icon" href="assets/icons/hoja.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="hoja" viewBox="0 0 32 32"><path d="M5 27C5 14 12 6 28 5c0 15-7 22-20 22" fill="currentColor"/><path d="M5 28c6-9 11-14 17-18" stroke="#F7F5EC" stroke-width="1.6" fill="none"/></symbol>
+  <symbol id="libro" viewBox="0 0 24 24"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H11v17H5.5A1.5 1.5 0 0 1 4 18.5v-14ZM13 3h5.5A1.5 1.5 0 0 1 20 4.5v14a1.5 1.5 0 0 1-1.5 1.5H13V3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="manos" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="lista" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera" id="cabecera">
+  <div class="contenedor barra">
+    <a class="logo" href="index.html" aria-label="MEDIPLANT, inicio"><svg width="28" height="28" aria-hidden="true"><use href="#hoja"/></svg>MEDIPLANT</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="visually-hidden">Abrir menú</span><span class="barras" aria-hidden="true"></span></button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="plantas.html">Plantas medicinales</a></li>
+        <li><a href="conocimiento.html">Conocimiento tradicional</a></li>
+        <li><a href="acerca.html">Acerca del proyecto</a></li>
+        <li><a href="fuentes.html">Fuentes de información</a></li>
+      </ul>
+      <a class="btn btn-primario" href="plantas.html">Explorar plantas</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="hero">
+  <div class="contenedor hero-grid">
+    <div class="hero-texto">
+      <p class="etiqueta">Misantla, Veracruz</p>
+      <h1>MEDIPLANT</h1>
+      <p class="lema">Conocimiento natural, herencia que perdura.</p>
+      <p class="lead">Un espacio digital para preservar, organizar y difundir el conocimiento tradicional sobre las plantas medicinales de Misantla: qué plantas son, dónde se encuentran y cómo las ha usado la población de la región.</p>
+      <div class="acciones">
+        <a class="btn btn-primario" href="plantas.html">Explorar el catálogo</a>
+        <a class="btn btn-sec" href="conocimiento.html">Conocer el conocimiento tradicional</a>
+      </div>
+    </div>
+    <figure class="hero-fig">
+      <div class="foto-slot"><img alt="" width="400" height="500" hidden data-foto="sitio:portada"></div>
+    </figure>
+  </div>
+</section>
+
+<section class="seccion fondo-blanco" id="presentacion" aria-labelledby="presT">
+  <div class="contenedor">
+    <div class="dos-col">
+      <div>
+        <p class="etiqueta">Presentación</p>
+        <h2 id="presT">¿Qué es MEDIPLANT?</h2>
+        <p>MEDIPLANT es una página web informativa, educativa y cultural desarrollada como proyecto académico de Ingeniería en Sistemas Computacionales del Instituto Tecnológico Superior de Misantla. Reúne en un solo lugar la información publicada sobre las plantas medicinales del municipio: investigaciones universitarias, artículos científicos y notas periodísticas con testimonios de médicos tradicionales.</p>
+        <p>Cada planta cuenta con una ficha que explica qué es, dónde se ha registrado, para qué se ha utilizado tradicionalmente y cómo se prepara, distinguiendo siempre lo documentado en Misantla de lo registrado en otras localidades de Veracruz.</p>
+      </div>
+      <div>
+        <p class="cita-grande">En Misantla, el conocimiento sobre las plantas no pertenece solo a los curanderos: prácticamente toda la población conoce algo de herbolaria medicinal, transmitida por tradición oral.</p>
+        <p class="meta">Así lo concluyó el estudio de herbolaria y medicina tradicional del municipio realizado en 1988.</p>
+      </div>
+    </div>
+    <ul class="cifras" id="cifras" aria-label="MEDIPLANT en cifras">
+      <li class="cifra"><strong data-cifra="total">32</strong><span>plantas medicinales en el catálogo</span></li>
+      <li class="cifra"><strong data-cifra="misantla">30</strong><span>con presencia o uso documentado en Misantla</span></li>
+      <li class="cifra"><strong>13</strong><span>localidades del municipio con registros de uso</span></li>
+      <li class="cifra"><strong>7</strong><span>fuentes de información consultadas</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="seccion" id="plantas" aria-labelledby="plantasT">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="etiqueta">Catálogo</p>
+      <h2 id="plantasT">Plantas medicinales de Misantla</h2>
+      <p>Desde la albahaca y la ruda de las limpias hasta los capulines de la sierra y el cachichín, fruto emblemático de la identidad misanteca. Algunas de las plantas documentadas en el municipio:</p>
+    </div>
+    <ul class="rejilla-plantas" id="destacadas"></ul>
+    <p class="centro"><a class="btn btn-primario" href="plantas.html">Ver todas las plantas</a></p>
+  </div>
+</section>
+
+<section class="memoria" id="memoria" aria-labelledby="memoriaT">
+  <div class="contenedor memoria-grid">
+    <div class="foto-slot foto-memoria"><img alt="" width="400" height="500" hidden data-foto="sitio:memoria"></div>
+    <div>
+      <p class="etiqueta">Por qué preservarlo</p>
+      <h2 id="memoriaT">La memoria de nuestras raíces.</h2>
+      <p>El conocimiento sobre las plantas medicinales se ha transmitido de generación en generación, sobre todo de palabra: en la cocina, en el huerto, en el campo y en la consulta con hueseros, yerberos y parteras. Es parte de la identidad de Misantla, donde se mezclan la herencia totonaca y la cultura mestiza.</p>
+      <p>Cuando ese saber depende solo de la memoria, puede perderse. Investigaciones de la región advierten que los cambios en el uso del suelo y en las formas de vida reducen tanto las plantas como el conocimiento sobre ellas. Organizar esta información en una herramienta digital ayuda a que las nuevas generaciones la conozcan y la valoren.</p>
+      <a class="enlace" href="conocimiento.html">Leer sobre el conocimiento tradicional</a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="secciones" aria-labelledby="seccionesT">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="etiqueta">Explora</p>
+      <h2 id="seccionesT">Lo que encontrarás en MEDIPLANT</h2>
+    </div>
+    <div class="secciones">
+      <a class="seccion-card" href="plantas.html"><svg width="30" height="30" aria-hidden="true"><use href="#hoja"/></svg><h3>Plantas medicinales</h3><p>Catálogo con buscador y filtros. Busca por nombre o por padecimiento, como «espanto» o «diarrea».</p><span class="ir">Ir al catálogo</span></a>
+      <a class="seccion-card" href="conocimiento.html"><svg width="30" height="30" aria-hidden="true"><use href="#manos"/></svg><h3>Conocimiento tradicional</h3><p>Qué es, cómo se transmite y qué se sabe de la medicina tradicional en Misantla y en Veracruz.</p><span class="ir">Leer la sección</span></a>
+      <a class="seccion-card" href="acerca.html"><svg width="30" height="30" aria-hidden="true"><use href="#libro"/></svg><h3>Acerca del proyecto</h3><p>Problemática, objetivo, alcance, público y funcionamiento de MEDIPLANT.</p><span class="ir">Conocer el proyecto</span></a>
+      <a class="seccion-card" href="fuentes.html"><svg width="30" height="30" aria-hidden="true"><use href="#lista"/></svg><h3>Fuentes de información</h3><p>Bibliografía completa de las investigaciones y notas en que se basa el contenido.</p><span class="ir">Ver las fuentes</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion fondo-blanco" id="proposito" aria-labelledby="propT">
+  <div class="contenedor">
+    <h2 class="centro" id="propT">Lo que busca MEDIPLANT</h2>
+    <div class="proposito">
+      <div><svg width="26" height="26" aria-hidden="true"><use href="#hoja"/></svg><h3>Preservar</h3><p>Dejar constancia, en un medio accesible, de los saberes sobre plantas medicinales que se han documentado en Misantla.</p></div>
+      <div><svg width="26" height="26" aria-hidden="true"><use href="#hoja"/></svg><h3>Organizar</h3><p>Ordenar la información dispersa en tesis, artículos y notas, y distinguir lo que corresponde a Misantla de lo que proviene de otras localidades.</p></div>
+      <div><svg width="26" height="26" aria-hidden="true"><use href="#hoja"/></svg><h3>Difundir</h3><p>Acercar este patrimonio a estudiantes, familias y personas interesadas, con lenguaje claro y respeto por su origen.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contenedor">
+  <aside class="aviso" aria-labelledby="avisoT">
+    <h2 id="avisoT">Aviso informativo</h2>
+    <p>MEDIPLANT es un proyecto informativo y educativo. Los usos descritos son prácticas tradicionales documentadas, no tratamientos recomendados. La información no sustituye la valoración ni las indicaciones de profesionales de la salud.</p>
+  </aside>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie-grid">
+    <div>
+      <a class="logo" href="index.html"><svg width="28" height="28" aria-hidden="true"><use href="#hoja"/></svg>MEDIPLANT</a>
+      <p>Espacio digital para preservar, organizar y difundir el conocimiento tradicional sobre las plantas medicinales de Misantla, Veracruz.</p>
+    </div>
+    <nav aria-label="Pie de página"><ul>
+      <li><a href="plantas.html">Plantas medicinales</a></li>
+      <li><a href="conocimiento.html">Conocimiento tradicional</a></li>
+      <li><a href="acerca.html">Acerca del proyecto</a></li>
+      <li><a href="fuentes.html">Fuentes de información</a></li>
+    </ul></nav>
+    <p>Misantla, Veracruz, México</p>
+  </div>
+  <div class="contenedor pie-creditos">
+    <p>Proyecto académico, Ingeniería en Sistemas Computacionales, Instituto Tecnológico Superior de Misantla.<br>Arturo Pérez Alejo, Azael González Pérez, Martín García López y Víctor Javier Araujo Martínez.</p>
+  </div>
+</footer>
+<script src="js/datos-plantas.js"></script>
+<script src="assets/images/creditos.js"></script>
+<script src="js/fotos.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/main.js"></script>
+<script src="js/inicio.js"></script>
+</body>
+</html>
