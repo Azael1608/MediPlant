@@ -52,7 +52,7 @@ window.MEDIPLANT_FOTOS = {
       "alt": ""
     },
     "cana-de-venado": {
-      "archivo": "cañaVenado.jpeg",
+      "archivo": "canaVenado.jpeg",
       "alt": ""
     },
     "guayaba": {
